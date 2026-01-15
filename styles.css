@@ -568,12 +568,12 @@ body {
 }
 
 /* Featured Project Section (Progressly) */
-.section-featured {
-    position: relative;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
-    color: white;
-    overflow: hidden;
-    padding: 160px 0;
+.section.section-featured {
+    position: relative !important;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%) !important;
+    color: white !important;
+    overflow: hidden !important;
+    padding: 160px 0 !important;
 }
 
 .featured-background {
@@ -875,8 +875,8 @@ body {
 
 /* Responsive for Featured Section */
 @media (max-width: 768px) {
-    .section-featured {
-        padding: 120px 0;
+    .section.section-featured {
+        padding: 120px 0 !important;
     }
 
     .featured-content {
