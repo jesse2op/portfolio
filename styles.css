@@ -1261,3 +1261,173 @@ body {
     }
 }
 
+/* --- Anthropic Claude Certification & AI Styling --- */
+
+/* Hero Badge */
+.hero-cert-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 20px;
+    background: linear-gradient(135deg, rgba(218, 119, 86, 0.12) 0%, rgba(184, 91, 57, 0.08) 100%);
+    border: 1px solid rgba(218, 119, 86, 0.3);
+    border-radius: 30px;
+    color: #c05621;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 12px rgba(218, 119, 86, 0.15);
+    transition: var(--transition);
+}
+
+.hero-cert-badge:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(218, 119, 86, 0.25);
+    border-color: rgba(218, 119, 86, 0.6);
+}
+
+.hero-cert-badge .sparkle {
+    font-size: 16px;
+    color: #da7756;
+}
+
+/* AI Project Card */
+.project-card-ai {
+    position: relative;
+    border: 2px solid rgba(218, 119, 86, 0.25);
+    background: linear-gradient(145deg, #ffffff 0%, #fffbf8 100%);
+    box-shadow: 0 6px 24px rgba(218, 119, 86, 0.08);
+}
+
+.project-card-ai:hover {
+    border-color: rgba(218, 119, 86, 0.5);
+    box-shadow: 0 12px 36px rgba(218, 119, 86, 0.18);
+}
+
+.project-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: linear-gradient(135deg, #da7756 0%, #b85b39 100%);
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 20px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.tech-tag-highlight {
+    background: rgba(218, 119, 86, 0.12) !important;
+    color: #b85b39 !important;
+    font-weight: 600 !important;
+    border: 1px solid rgba(218, 119, 86, 0.3);
+}
+
+/* AI Skill Badges */
+.skill-badge-ai {
+    background: linear-gradient(135deg, #fffbf8 0%, #fff7f2 100%);
+    border: 1px solid rgba(218, 119, 86, 0.2);
+    color: #2d3748;
+}
+
+.skill-badge-ai:hover {
+    background: linear-gradient(135deg, #da7756 0%, #b85b39 100%) !important;
+    color: white !important;
+    border-color: transparent;
+}
+
+/* Claude Certification Card */
+.cert-card-claude {
+    background: linear-gradient(135deg, #fffcf9 0%, #fff5ef 100%);
+    border: 1.5px solid rgba(218, 119, 86, 0.3);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 32px;
+    transition: var(--transition);
+    box-shadow: 0 4px 16px rgba(218, 119, 86, 0.08);
+}
+
+.cert-card-claude:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(218, 119, 86, 0.18);
+    border-color: rgba(218, 119, 86, 0.6);
+}
+
+.cert-icon-anthropic {
+    font-size: 34px;
+    color: #da7756;
+}
+
+.cert-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+}
+
+.cert-header-row h3 {
+    font-size: 19px;
+    font-weight: 700;
+    color: #1a202c;
+    margin-bottom: 0;
+}
+
+.cert-tag {
+    background: #da7756;
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 12px;
+    letter-spacing: 0.5px;
+}
+
+.cert-issuer {
+    font-size: 14px;
+    color: #718096;
+    margin-bottom: 10px;
+}
+
+.cert-issuer code {
+    background: rgba(218, 119, 86, 0.1);
+    color: #b85b39;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: monospace;
+    font-size: 13px;
+}
+
+.cert-desc {
+    font-size: 14px;
+    color: #4a5568;
+    line-height: 1.5;
+    margin-bottom: 16px;
+}
+
+.btn-verify-cert {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 18px;
+    background: linear-gradient(135deg, #da7756 0%, #b85b39 100%);
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 20px;
+    transition: var(--transition);
+    box-shadow: 0 2px 8px rgba(218, 119, 86, 0.3);
+}
+
+.btn-verify-cert:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 14px rgba(218, 119, 86, 0.45);
+    background: linear-gradient(135deg, #e57d5b 0%, #c4623f 100%);
+    color: white;
+}
+
+
